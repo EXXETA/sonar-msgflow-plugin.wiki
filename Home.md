@@ -10,6 +10,10 @@ Sonar-Version: 5.4.2
 IIB-Version: version 7 and later  
 Sonar-Version: 6.7 and later
 
+### Plugin version 1.1.4
+IIB-Version: version 7 and later  
+Sonar-Version: 7.4 and later
+
 ### Plugin version 1.2.*
 IIB-Version: version 7 and later  
 Sonar-Version: 7.9 and later
